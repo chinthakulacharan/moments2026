@@ -1,0 +1,15 @@
+:root{--bg:#000;--ink:#f4f4f2;--dim:#9aa09c;--glow:#7dffb0;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--ink);overflow:hidden;font-family:'Space Grotesk',system-ui,sans-serif}
+body{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px}
+.name,.tag{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;margin:0;text-align:center;opacity:0}
+.name{font-size:clamp(52px,16vw,84px);line-height:1;letter-spacing:.04em}
+.tag{font-size:clamp(24px,7vw,36px);letter-spacing:.08em;color:var(--glow)}
+.frame{width:min(100%,480px);overflow:hidden;-webkit-mask-image:radial-gradient(ellipse 68% 62% at 50% 32%,#000 52%,transparent 100%);mask-image:radial-gradient(ellipse 68% 62% at 50% 32%,#000 52%,transparent 100%)}
+canvas{display:block;width:100%;height:auto;transform-origin:50% 28%}
+#start{position:fixed;inset:0;background:#000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;z-index:5;padding:24px;text-align:center}
+#start p{margin:0;color:var(--dim);font-size:17px}
+#go{padding:14px 34px;border-radius:999px;border:1px solid var(--glow);background:transparent;color:var(--glow);font:500 17px 'Space Grotesk',sans-serif;cursor:pointer}
+#go:focus-visible{outline:2px solid var(--glow);outline-offset:3px}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+#intro{position:fixed;inset:0;width:100%;height:100%;z-index:3;display:none;transition:opacity .9s;background:#06020c}
